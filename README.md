@@ -1,98 +1,19 @@
-<!-- Título fixo -->
-<h2>👋 Olá, me chamo Fernando Arruda Monteiro!</h2>
+<!-- Banner do topo: imagem gerada pelo Capsule Render, com degradê azul e seu nome --> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=190&section=header&text=Fernando%20Arruda%20Monteiro&fontSize=38&fontColor=ffffff&fontAlignY=36&desc=Back-end%20%7C%20Automa%C3%A7%C3%A3o%20%7C%20IA%20aplicada&descSize=17&descAlignY=58" width="100%" alt="Banner"/> <!-- Bloco centralizado: texto animado + botões de contato --> <div align="center"> <!-- Texto que "digita" sozinho, alternando as três frases (separadas por ;) --> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=2563EB&center=true&vCenter=true&width=520&lines=Desenvolvedor+back-end+com+Java+e+Python;Automa%C3%A7%C3%A3o+de+processos+com+dados;IA+aplicada+a+Fundos+de+Investimento" alt="Texto animado"/> <!-- Botões de contato: cada badge é uma imagem dentro de um link -->
 
-<!-- Apresentação -->
-💼 Desenvolvedor e estagiário na **XP Inc.**, onde aplico IA e Python no desenvolvimento de automações e programas voltados à área de **Fundos de Investimento**.
+<a href="https://www.linkedin.com/in/fernando-monteiro-278b86231"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://fernando-a-monteiro.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0f172a?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"/></a> <a href="mailto:fernando.arruda.m@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
 
-<!-- Foco -->
-🎯 Meu foco é **desenvolvimento back-end e automação de processos** com Java e Python, unindo engenharia de software e inteligência artificial para criar sistemas que lidam com dados, integrações e fluxos críticos, onde a precisão importa.
-
+</div> <!-- Seção "Sobre mim": cada linha com uma informação, sem repetir a XP duas vezes -->
+👨‍💻 Sobre mim
+<!-- Onde trabalha e o que faz lá -->
+💼 Estagiário de desenvolvimento na XP Inc. (ago/2026 – atual), criando automações em Python e IA para a área de Fundos de Investimento
+<!-- Foco técnico -->
+🎯 Foco em back-end e automação de processos: sistemas que lidam com dados, integrações e fluxos críticos, onde a precisão importa
 <!-- Formação -->
-🎓 Estudante de **Análise e Desenvolvimento de Sistemas** na Fatec Mogi das Cruzes.
-
-<!-- Experiência -->
-🏢 **Estagiário de Desenvolvimento** — XP Inc. *(Agosto/2026 – atual)*
-
----
-
-<!-- Dois cards lado a lado no tema radical, gerados pelo GitHub Stats Extended -->
-<p>
-  <img src="https://github-stats-extended.vercel.app/api?username=fernando-a-monteiro&show_icons=true&theme=radical&locale=pt-br" height="165" alt="GitHub Stats"/>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=fernando-a-monteiro&layout=compact&theme=radical&locale=pt-br" height="165" alt="Linguagens mais usadas"/>
-</p>
-
----
-
-<!-- Stack em tabela por categoria: <th> é o cabeçalho e cada <td> é uma célula -->
-<table>
-  <!-- Linha de cabeçalho -->
-  <tr>
-    <th>BACK-END</th>
-    <th>DADOS</th>
-  </tr>
-  <!-- Linha 1: Java no back-end e MySQL em dados -->
-  <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="70" alt="Java" title="Java"/></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="70" alt="MySQL" title="MySQL"/></td>
-  </tr>
-  <!-- Linha 2: Python no back-end e Databricks em dados (ícone do Simple Icons) -->
-  <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="70" alt="Python" title="Python"/></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/databricks" height="70" alt="Databricks" title="Databricks"/></td>
-  </tr>
-</table>
-
-<!-- O que está em estudo, em texto pequeno -->
-<sub>📚 Em aprendizado: FastAPI, Microsoft Azure e integração com LLMs</sub>
-
----
-
-<!-- Os três projetos com o mesmo destaque -->
-## 🚀 Projetos em destaque
-
-<!-- Projeto 1: Sistema Bancário Core -->
-### 🏦 [Sistema Bancário Core](https://github.com/fernando-a-monteiro/core-banking-system)
-
-<!-- Badges do projeto -->
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow?style=for-the-badge)
-
-<!-- Descrição -->
-Um sistema bancário desenvolvido de forma iterativa, documentando a evolução de uma arquitetura real:
-
-<!-- Tabela de fases -->
-| Fase | Etapa | Conteúdo |
-| :---: | :--- | :--- |
-| 🚧 | **Fundação** | Orientação a objetos e persistência de dados |
-| ⏳ | **Confiabilidade** | Testes automatizados e tratamento de concorrência |
-| ⏳ | **Escala** | Docker, CI/CD, nuvem e otimização de performance |
-
-<!-- Projeto 2: agente Smith -->
-### 🤖 [Smith — Educador Financeiro](https://github.com/fernando-a-monteiro/smith-educador-financeiro)
-
-<!-- Badges do projeto -->
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![IA Generativa](https://img.shields.io/badge/IA-Generativa-8A2BE2?style=for-the-badge)
-
-<!-- Descrição -->
-Agente de IA educativo sobre fundos de investimento, que explica conceitos do mercado de forma acessível.
-
-<!-- Projeto 3: detecção de fraude -->
-### 🔍 [Detecção de Fraude em Cartão de Crédito](https://github.com/fernando-a-monteiro/deteccao-fraude-cartao)
-
-<!-- Badges do projeto -->
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-<!-- Descrição -->
-Análise de transações e identificação de fraudes com Python e Pandas, do tratamento dos dados à avaliação dos resultados.
-
----
-
-<!-- Contato no final, com o ícone grande do LinkedIn (Devicon, que já funcionou antes) -->
-### Contato
-
-<!-- Ícone quadrado clicável: o <a> é o link e o <img> é o ícone -->
-<a href="https://www.linkedin.com/in/fernando-monteiro-278b86231" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="55" alt="LinkedIn" title="Acesse meu LinkedIn"/>
-</a>
+🎓 Análise e Desenvolvimento de Sistemas — Fatec Mogi das Cruzes
+<!-- O que está estudando agora (antes ficava escondido em letra pequena) -->
+📚 Estudando agora: FastAPI, Microsoft Azure e integração com LLMs
+<!-- Seção de tecnologias -->
+🛠️ Tecnologias
+<!-- Tabela com duas colunas: rótulo à esquerda e os ícones/badges à direita --> <table> <!-- Linha 1: linguagens e back-end, com ícones em formato de card (Skill Icons) --> <tr> <td align="center"><b>Back-end</b></td> <td><img src="https://skillicons.dev/icons?i=java,py,fastapi,mysql&perline=8" alt="Java, Python, FastAPI, MySQL"/></td> </tr> <!-- Linha 2: dados e IA, com badges do Shields.io (logos que o Skill Icons não tem) --> <tr> <td align="center"><b>Dados & IA</b></td> <td> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/> <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/> </td> </tr> <!-- Linha 3: ferramentas do dia a dia --> <tr> <td align="center"><b>Ferramentas</b></td> <td><img src="https://skillicons.dev/icons?i=git,github,azure,vscode&perline=8" alt="Git, GitHub, Azure, VS Code"/></td> </tr> </table> <!-- Seção de destaque: só o portfólio -->
+🚀 Em destaque
+<!-- Card do portfólio: uma tabela de uma célula funciona como "caixa" no GitHub --> <table> <tr> <td> <!-- Título do card com link --> <h3>🌐 <a href="https://fernando-a-monteiro.github.io">Portfólio pessoal</a></h3> <!-- Descrição curta --> Meus projetos, experiência e certificações reunidos em um só lugar. <br/><br/> <!-- Botão de acesso --> <a href="https://fernando-a-monteiro.github.io"><img src="https://img.shields.io/badge/Acessar%20portf%C3%B3lio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar portfólio"/></a> </td> </tr> </table> <!-- Rodapé: a mesma onda do topo, virada para baixo, fechando a página --> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=110&section=footer" width="100%" alt="Rodapé"/>
